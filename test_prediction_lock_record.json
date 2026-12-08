@@ -1,0 +1,12 @@
+{
+  "selected_method": "manual",
+  "selected_config_id": "M3",
+  "threshold": 0.5,
+  "test_rows": 824,
+  "model_seeds": {
+    "primary": 2862407974,
+    "stability_2": 2080687496,
+    "stability_3": 2677659598
+  },
+  "prediction_file_sha256": "b787baf83751bc47c5948d6b30239743af09c3e2ad6bf06c41c94c9735d7c9b1"
+}
